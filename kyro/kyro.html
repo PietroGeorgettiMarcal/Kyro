@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kyro Fluxo Inteligente + Life OS</title>
+    <link rel="stylesheet" href="styles/css/kyro.css">
+    <link rel="shortcut icon" href="https://placehold.co/32x32/ea580c/FFFFFF?text=K" type="image/x-icon">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'kyro-orange': {
+                            500: '#f97316',
+                            600: '#ea580c',
+                            700: '#c2410c',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #d1d5db; border-radius: 0px; }
+        .dark ::-webkit-scrollbar-thumb { background: #4b5563; }
+        body { transition: background-color 0.2s, color 0.2s; }
+    </style>
+
+</head>
+<body class="font-sans bg-white text-gray-900 antialiased dark:bg-black dark:text-gray-100">
+
+    <div id="landing-page">
+        <header class="bg-white dark:bg-black border-b border-gray-200 dark:border-gray-800 sticky top-0 z-50">
+            <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between items-center h-16">
+                    <div class="flex-shrink-0">
+                        <a href="#" class="text-2xl font-bold text-gray-900 dark:text-white flex items-center gap-2">
+                            <i data-lucide="layers" class="text-kyro-orange-600"></i> Kyro
+                        </a>
+                    </div>
+                    
+                    <div class="hidden md:flex md:items-center md:space-x-8">
+                        <a href="#sobre" class="text-gray-600 dark:text-gray-400 hover:text-kyro-orange-600 dark:hover:text-kyro-orange-500 font-medium transition-colors">Sobre</a>
+                        <a href="#servicos" class="text-gray-600 dark:text-gray-400 hover:text-kyro-orange-600 dark:hover:text-kyro-orange-500 font-medium transition-colors">Serviços</a>
+                        
+                        <button id="theme-toggle" class="p-2 text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-sm transition-colors focus:outline-none">
+                            <i data-lucide="moon" id="theme-toggle-dark-icon" class="hidden w-5 h-5"></i>
+                            <i data-lucide="sun" id="theme-toggle-light-icon" class="hidden w-5 h-5"></i>
+                        </button>
+
+                        <a href="#login" class="bg-kyro-orange-600 text-white px-5 py-2 text-sm font-medium hover:bg-kyro-orange-700 transition-colors rounded-sm">
+                            Login
+                        </a>
+                    </div>
+                    
+                    <div class="md:hidden flex items-center gap-4">
+                         <button id="theme-toggle-mobile" class="p-2 text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-sm transition-colors">
+                            <i data-lucide="sun-moon" class="w-6 h-6"></i>
+                        </button>
+
+                        <button id="mobile-menu-button" class="p-2 text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white">
+                            <i data-lucide="menu" id="menu-icon-open"></i>
+                            <i data-lucide="x" id="menu-icon-close" class="hidden"></i>
+                        </button>
+                    </div>
+                </div>
+            </nav>
+
+            <div id="mobile-menu" class="hidden md:hidden bg-gray-50 dark:bg-gray-900 border-b border-gray-200 dark:border-gray-800 w-full absolute">
+                <div class="px-4 pt-2 pb-4 space-y-2">
+                    <a href="#sobre" class="block py-2 text-gray-700 dark:text-gray-300 font-medium">Sobre</a>
+                    <a href="#servicos" class="block py-2 text-gray-700 dark:text-gray-300 font-medium">Serviços</a>
+                    <a href="#login" class="bg-kyro-orange-600 text-white block w-full text-center py-2 font-medium hover:bg-kyro-orange-700 mt-4 rounded-sm">Login</a>
+                </div>
+            </div>
+        </header>
+
+        <section class="bg-gray-50 dark:bg-[#0a0a0a] py-20 md:py-32 border-b border-gray-200 dark:border-gray-800">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <span class="inline-block py-1 px-3 border border-gray-300 dark:border-gray-700 text-gray-600 dark:text-gray-400 text-sm font-bold mb-6 bg-white dark:bg-black rounded-sm">
+                    Versão 3.0 Live
+                </span>
+                <h1 class="text-4xl md:text-6xl font-bold mb-6 text-gray-900 dark:text-white tracking-tight">
+                    Seu Fluxo de Trabalho,<br/> Reinventado.
+                </h1>
+                <p class="text-lg md:text-xl text-gray-600 dark:text-gray-400 max-w-2xl mx-auto mb-10">
+                    Um sistema centralizado e direto que unifica Gestão Corporativa e Life OS.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="../smart-planner/smart-planner.html" class="inline-block">
+                        <button class="w-full sm:w-auto bg-kyro-orange-600 text-white px-8 py-3.5 font-semibold text-lg hover:bg-kyro-orange-700 transition-colors flex items-center justify-center gap-2 rounded-sm">
+                            <i data-lucide="rocket" class="w-5 h-5"></i> Acessar SmartPlanner
+                        </button>
+                    </a>
+                    <a href="#servicos" class="inline-block">
+                        <button class="w-full sm:w-auto bg-white dark:bg-black border border-gray-300 dark:border-gray-700 text-gray-900 dark:text-white px-8 py-3.5 font-semibold text-lg hover:bg-gray-50 dark:hover:bg-gray-900 transition-colors flex items-center justify-center gap-2 rounded-sm">
+                            <i data-lucide="grid" class="w-5 h-5"></i> Explorar Apps
+                        </button>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="py-20 bg-white dark:bg-black border-b border-gray-200 dark:border-gray-800">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-6">Mais que software, um <span class="text-kyro-orange-600">Sistema Base</span>.</h2>
+                        <p class="text-gray-600 dark:text-gray-400 mb-6">
+                            A Kyro integra o módulo Life OS 3.0, permitindo gerenciar trabalho, dados e processos em um único hub limpo e focado no essencial.
+                        </p>
+                        <ul class="space-y-4">
+                            <li class="flex items-start gap-3 text-gray-700 dark:text-gray-300">
+                                <i data-lucide="check" class="text-kyro-orange-600 w-5 h-5 mt-0.5"></i> 
+                                <span>Automação de processos repetitivos</span>
+                            </li>
+                            <li class="flex items-start gap-3 text-gray-700 dark:text-gray-300">
+                                <i data-lucide="check" class="text-kyro-orange-600 w-5 h-5 mt-0.5"></i> 
+                                <span>Inteligência Artificial generativa</span>
+                            </li>
+                            <li class="flex items-start gap-3 text-gray-700 dark:text-gray-300">
+                                <i data-lucide="check" class="text-kyro-orange-600 w-5 h-5 mt-0.5"></i> 
+                                <span>Gestão integrada de equipes</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-gray-50 dark:bg-[#0a0a0a] border border-gray-200 dark:border-gray-800 p-8 rounded-sm">
+                        <div class="grid grid-cols-2 gap-6">
+                            <div class="border border-gray-200 dark:border-gray-800 bg-white dark:bg-black p-4 rounded-sm">
+                                <i data-lucide="bar-chart" class="text-gray-900 dark:text-white mb-4"></i>
+                                <div class="h-2 w-full bg-gray-200 dark:bg-gray-800 mb-2"></div>
+                                <div class="h-2 w-2/3 bg-gray-200 dark:bg-gray-800"></div>
+                            </div>
+                            <div class="border border-gray-200 dark:border-gray-800 bg-white dark:bg-black p-4 rounded-sm mt-6">
+                                <i data-lucide="users" class="text-gray-900 dark:text-white mb-4"></i>
+                                <div class="h-2 w-full bg-gray-200 dark:bg-gray-800 mb-2"></div>
+                                <div class="h-2 w-1/2 bg-gray-200 dark:bg-gray-800"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicos" class="py-20 bg-gray-50 dark:bg-[#0a0a0a] border-b border-gray-200 dark:border-gray-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+                    <div>
+                        <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-2">Ecossistema</h2>
+                        <p class="text-gray-600 dark:text-gray-400">Ferramentas organizadas para o dia a dia.</p>
+                    </div>
+                    
+                    <div class="w-full md:w-80 relative">
+                        <i data-lucide="search" class="absolute left-3 top-3 h-5 w-5 text-gray-400"></i>
+                        <input type="text" id="service-search" placeholder="Buscar..." 
+                            class="w-full pl-10 pr-4 py-2.5 border border-gray-300 dark:border-gray-700 bg-white dark:bg-black text-gray-900 dark:text-white focus:outline-none focus:border-kyro-orange-600 dark:focus:border-kyro-orange-500 rounded-sm transition-colors">
+                    </div>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4" id="services-grid">
+                    
+                    <a href="../smart-planner/smart-planner.html" class="service-card block" data-category="produtividade">
+                        <div class="h-full bg-white dark:bg-black p-6 border border-gray-200 dark:border-gray-800 hover:border-kyro-orange-600 transition-colors rounded-sm relative">
+                            <span class="absolute top-4 right-4 text-xs font-bold bg-gray-100 dark:bg-gray-800 px-2 py-1 text-gray-600 dark:text-gray-300 rounded-sm">PRO</span>
+                            <i data-lucide="calendar-days" class="w-8 h-8 text-gray-900 dark:text-white mb-4"></i>
+                            <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">SmartPlanner</h3>
+                            <p class="text-sm text-gray-600 dark:text-gray-400">Agendamento inteligente onde a IA gerencia suas reuniões.</p>
+                        </div>
+                    </a>
+
+                    <a href="../processo/processo_sem_ai.html" class="service-card block" data-category="automacao">
+                        <div class="h-full bg-white dark:bg-black p-6 border border-gray-200 dark:border-gray-800 hover:border-kyro-orange-600 transition-colors rounded-sm">
+                            <i data-lucide="file-search" class="w-8 h-8 text-gray-900 dark:text-white mb-4"></i>
+                            <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">Processos IA</h3>
+                            <p class="text-sm text-gray-600 dark:text-gray-400">Automação para extração de dados de débitos e BICs.</p>
+                        </div>
+                    </a>
+                    
+                    <a href="../kyro-suite/kyro-suite.html" class="service-card block" data-category="ia">
+                         <div class="h-full bg-white dark:bg-black p-6 border border-gray-200 dark:border-gray-800 hover:border-kyro-orange-600 transition-colors rounded-sm">
+                            <i data-lucide="sparkles" class="w-8 h-8 text-gray-900 dark:text-white mb-4"></i>
+                            <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">Kyro Suite</h3>
+                            <p class="text-sm text-gray-600 dark:text-gray-400">Gerador de despachos técnicos alimentado por dados.</p>
+                        </div>
+                    </a>
+
+                    <a href="../escala/escala.html" class="service-card block" data-category="rh">
+                        <div class="h-full bg-white dark:bg-black p-6 border border-gray-200 dark:border-gray-800 hover:border-kyro-orange-600 transition-colors rounded-sm">
+                            <i data-lucide="calendar-clock" class="w-8 h-8 text-gray-900 dark:text-white mb-4"></i>
+                            <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">Escalas</h3>
+                            <p class="text-sm text-gray-600 dark:text-gray-400">Organize turnos de trabalho de forma prática.</p>
+                        </div>
+                    </a>
+
+                    <a href="../ponto-digital/ponto-digital.html" class="service-card block" data-category="rh">
+                         <div class="h-full bg-white dark:bg-black p-6 border border-gray-200 dark:border-gray-800 hover:border-kyro-orange-600 transition-colors rounded-sm">
+                            <i data-lucide="fingerprint" class="w-8 h-8 text-gray-900 dark:text-white mb-4"></i>
+                            <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">Ponto Digital</h3>
+                            <p class="text-sm text-gray-600 dark:text-gray-400">Registro seguro de entrada e saída de colaboradores.</p>
+                        </div>
+                    </a>
+
+                    <a href="../portal-rh/portal-rh.html" class="service-card block" data-category="rh">
+                        <div class="h-full bg-white dark:bg-black p-6 border border-gray-200 dark:border-gray-800 hover:border-kyro-orange-600 transition-colors rounded-sm">
+                            <i data-lucide="users-2" class="w-8 h-8 text-gray-900 dark:text-white mb-4"></i>
+                            <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">Portal RH</h3>
+                            <p class="text-sm text-gray-600 dark:text-gray-400">Gestão completa de colaboradores e benefícios.</p>
+                        </div>
+                    </a>
+                    
+                    <a href="../Analytics PRO/analytics.html" class="service-card block" data-category="dados">
+                        <div class="h-full bg-white dark:bg-black p-6 border border-gray-200 dark:border-gray-800 hover:border-kyro-orange-600 transition-colors rounded-sm">
+                            <i data-lucide="pie-chart" class="w-8 h-8 text-gray-900 dark:text-white mb-4"></i>
+                            <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">Analytics PRO</h3>
+                            <p class="text-sm text-gray-600 dark:text-gray-400">Transforme planilhas em gráficos de decisão.</p>
+                        </div>
+                    </a>
+
+                    <a href="../ramais/ramais.html" class="service-card block" data-category="comunicacao">
+                        <div class="h-full bg-white dark:bg-black p-6 border border-gray-200 dark:border-gray-800 hover:border-kyro-orange-600 transition-colors rounded-sm">
+                            <i data-lucide="phone-call" class="w-8 h-8 text-gray-900 dark:text-white mb-4"></i>
+                            <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">Lista de Ramais</h3>
+                            <p class="text-sm text-gray-600 dark:text-gray-400">Encontre contatos de qualquer colaborador.</p>
+                        </div>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+        
+        <section id="login" class="py-24 bg-white dark:bg-black border-b border-gray-200 dark:border-gray-800">
+             <div class="max-w-md mx-auto px-4 text-center">
+                <i data-lucide="lock" class="w-8 h-8 text-gray-900 dark:text-white mx-auto mb-6"></i>
+                <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-4">Acesso Restrito</h2>
+                <p class="text-gray-600 dark:text-gray-400 mb-8">
+                    Autentique-se para acessar seu painel de controle.
+                </p>
+                
+                <button id="btn-login-google" class="w-full flex items-center justify-center gap-3 bg-white dark:bg-black border border-gray-300 dark:border-gray-700 text-gray-900 dark:text-white px-6 py-3 hover:bg-gray-50 dark:hover:bg-gray-900 transition-colors rounded-sm font-medium">
+                    <img src="https://www.svgrepo.com/show/475656/google-color.svg" class="w-5 h-5" alt="Google">
+                    <span>Continuar com Google</span>
+                </button>
+            </div>
+        </section>
+
+        <footer class="bg-gray-50 dark:bg-[#0a0a0a] py-12">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+                    <div class="flex items-center gap-2">
+                         <i data-lucide="layers" class="text-gray-900 dark:text-white w-5 h-5"></i>
+                         <span class="font-bold text-gray-900 dark:text-white">Kyro</span>
+                    </div>
+                    <div class="text-sm text-gray-500 dark:text-gray-400">
+                        &copy; <span id="current-year"></span> Sistema Kyro.
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+        lucide.createIcons();
+
+        // Menu Mobile
+        const menuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIconOpen = document.getElementById('menu-icon-open');
+        const menuIconClose = document.getElementById('menu-icon-close');
+
+        if(menuButton) {
+            menuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+                menuIconOpen.classList.toggle('hidden');
+                menuIconClose.classList.toggle('hidden');
+            });
+        }
+
+        // Dark Mode
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const themeToggleDarkIcon = document.getElementById('theme-toggle-dark-icon');
+        const themeToggleLightIcon = document.getElementById('theme-toggle-light-icon');
+        const themeToggleMobile = document.getElementById('theme-toggle-mobile');
+
+        if (localStorage.getItem('color-theme') === 'dark' || (!('color-theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+            themeToggleLightIcon.classList.remove('hidden');
+        } else {
+            document.documentElement.classList.remove('dark');
+            themeToggleDarkIcon.classList.remove('hidden');
+        }
+
+        function toggleTheme() {
+            themeToggleDarkIcon.classList.toggle('hidden');
+            themeToggleLightIcon.classList.toggle('hidden');
+
+            if (localStorage.getItem('color-theme')) {
+                if (localStorage.getItem('color-theme') === 'light') {
+                    document.documentElement.classList.add('dark');
+                    localStorage.setItem('color-theme', 'dark');
+                } else {
+                    document.documentElement.classList.remove('dark');
+                    localStorage.setItem('color-theme', 'light');
+                }
+            } else {
+                if (document.documentElement.classList.contains('dark')) {
+                    document.documentElement.classList.remove('dark');
+                    localStorage.setItem('color-theme', 'light');
+                } else {
+                    document.documentElement.classList.add('dark');
+                    localStorage.setItem('color-theme', 'dark');
+                }
+            }
+        }
+
+        themeToggleBtn.addEventListener('click', toggleTheme);
+        if(themeToggleMobile) themeToggleMobile.addEventListener('click', toggleTheme);
+
+        // Pesquisa (Simplificada sem animações de pulo)
+        const searchInput = document.getElementById('service-search');
+        const serviceCards = document.querySelectorAll('.service-card');
+
+        searchInput.addEventListener('keyup', (e) => {
+            const term = e.target.value.toLowerCase();
+            
+            serviceCards.forEach(card => {
+                const title = card.querySelector('h3').textContent.toLowerCase();
+                const desc = card.querySelector('p').textContent.toLowerCase();
+                
+                if(title.includes(term) || desc.includes(term)) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
